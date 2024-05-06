@@ -165,6 +165,7 @@ dependencyResolutionManagement {
 
 BOM to JetPack Androidx library version mapping for minCompileSdk.
 
-`项目是基于Androidx Jetpack 进行的封装，主要方便自己的项目进行升级,不用每次都去查找对应的版本, 但是不是含有所有的Jetpack项目，只是一些常用的项目，如果有需要其他还是需要你自己去查找对应的版本，也可以对当前项目进行升级 ,你可以clone下来，进行添加`
+>项目是基于Androidx Jetpack 进行的封装，主要方便自己的项目进行升级,不用每次都去查找对应的版本, 但是不是含有所有的Jetpack项目，只是一些常用的项目，如果有需要其他还是需要你自己去查找对应的版本，也可以对当前项目进行升级 ,你也可以fork下来，进行自定义添加相关自己的依赖，如果涉及一些私有库，你发布的话到本地、gitlab的package等等
+
 
 如果这个技术或者项目对你们也有用的话，可以点赞文章或者star项目一下。
